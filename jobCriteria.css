@@ -1,0 +1,28 @@
+body {
+ font-family: Arial;
+ padding: 40px;
+ background: #eef2ff;
+ text-align: center;
+}
+button {
+ padding: 12px 20px;
+ font-size: 16px;
+ border-radius: 5px;
+ border: none;
+ background: #4c6ef5;
+ color: white;
+ cursor: pointer;
+}
+button:hover {
+ background: #364fc7;
+}
+#result {
+ margin-top: 25px;
+ padding: 20px;
+ font-size: 18px;
+ background: white;
+ border-radius: 10px;
+ display: inline-block;
+ min-width: 250px;
+ box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}

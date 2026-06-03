@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<images>
+    <image id="1">
+        <thumbnail>images/image1.jfif</thumbnail>
+        <background>images/image4.jfif</background>
+    </image>
+    <image id="2">
+        <thumbnail>images/image2.jfif</thumbnail>
+        <background>images/background.webp</background>
+    </image>
+    <image id="3">
+        <thumbnail>images/image3.jfif</thumbnail>
+        <background>images/user.jpg</background>
+    </image>
+</images>
